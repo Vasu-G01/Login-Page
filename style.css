@@ -1,0 +1,101 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.back-vid{
+  position: fixed;   
+  right: 0;
+  bottom: 0;
+  min-width: 100%;       
+  min-height: 100%;      
+  object-fit: cover;     
+  z-index: -1;           
+}
+
+.nav ul{
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+ul li {
+  float: left;
+}
+
+.nav ul li{
+    display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.container{
+    display: flex;
+}
+
+.login{
+    width: 40vw;
+    padding: 40px;
+    font-size: 20px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    margin: 40px;
+    border-radius: 20px;
+    color: whitesmoke;
+    height: 50vh;
+}
+
+.login input[type = text] , [type = password]{
+    height: 30px;
+    width: 30vw;
+    border-radius: 20px;
+    border: none;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+    background: none;
+    margin-top: 30px;
+    color: whitesmoke;
+}
+
+button{
+    margin-top: 30px;
+    height: 30px;
+    width: 100px;
+    border-radius: 20px;
+    border: none;
+    font-weight: bolder;
+    color: whitesmoke;
+    background: none;
+    transition: background ease-in-out 0.15s,background ease-in-out 0.15s;
+}
+
+button:hover{
+    background: whitesmoke;
+    color: black;
+
+}
+
+.about{
+    width: 60vw;
+    padding: 60px;
+    float: right;
+    font-size: 20px;
+        background-color: rgba(0, 0, 0, 0.7);
+    margin: 40px;
+    border-radius: 20px;
+    color: whitesmoke;
+}
+
+.end{
+    height: 300px;
+    background-color: whitesmoke;
+    border-radius: 30px;
+    padding: 30px;
+    font-size: 20px;
+}
+
+.end ul li{
+    list-style: none;
+    margin-left: 110px;
+}
